@@ -1,0 +1,1 @@
+1. npm create vite@latest rootproject : 프로젝트 만들때 npm 을 설치해야 하나? 
